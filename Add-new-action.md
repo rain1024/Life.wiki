@@ -1,4 +1,4 @@
-In **Android app**
+In **`Android` app**
 
 Step 1: Add new record to database
 
